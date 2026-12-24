@@ -1,0 +1,688 @@
+Собственные тесты: 72; открытые тесты: 110; неуспешные группы: 0
+Добавлено 1809 поясняющих комментариев после строк кода; синтаксическое дерево Python совпадает с исходной версией. test_public.py оставлен без изменений. Закрытые тесты недоступны.
+
+=== ticket_01 test_main ===
+test_counts (test_main.TestMain.test_counts) ... ok
+test_double_root (test_main.TestMain.test_double_root) ... ok
+test_shared_root (test_main.TestMain.test_shared_root) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_01 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+test_case_03 (test_public.Task1.test_case_03) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.111s
+
+OK
+
+=== ticket_01 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.063s
+
+OK
+
+=== ticket_02 test_main ===
+test_eps (test_main.TestMain.test_eps) ... ok
+test_spread (test_main.TestMain.test_spread) ... ok
+test_third (test_main.TestMain.test_third) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_02 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+test_case_03 (test_public.Task1.test_case_03) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.123s
+
+OK
+
+=== ticket_02 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.065s
+
+OK
+
+=== ticket_03 test_main ===
+test_duplicates (test_main.TestMain.test_duplicates) ... ok
+test_limit (test_main.TestMain.test_limit) ... ok
+test_report (test_main.TestMain.test_report) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_03 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+test_case_03 (test_public.Task1.test_case_03) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.117s
+
+OK
+
+=== ticket_03 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+test_case_03 (test_public.Task2.test_case_03) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.098s
+
+OK
+
+=== ticket_04 test_main ===
+test_duplicates (test_main.TestMain.test_duplicates) ... ok
+test_empty (test_main.TestMain.test_empty) ... ok
+test_open (test_main.TestMain.test_open) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_04 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+test_case_03 (test_public.Task1.test_case_03) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.107s
+
+OK
+
+=== ticket_04 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.064s
+
+OK
+
+=== ticket_05 test_main ===
+test_cutoff (test_main.TestMain.test_cutoff) ... ok
+test_exact (test_main.TestMain.test_exact) ... ok
+test_order (test_main.TestMain.test_order) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_05 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.064s
+
+OK
+
+=== ticket_05 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.063s
+
+OK
+
+=== ticket_06 test_main ===
+test_error (test_main.TestMain.test_error) ... ok
+test_limit (test_main.TestMain.test_limit) ... ok
+test_median (test_main.TestMain.test_median) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_06 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+test_case_03 (test_public.Task1.test_case_03) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.092s
+
+OK
+
+=== ticket_06 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.074s
+
+OK
+
+=== ticket_07 test_main ===
+test_empty_slice (test_main.TestMain.test_empty_slice) ... ok
+test_negative (test_main.TestMain.test_negative) ... ok
+test_step (test_main.TestMain.test_step) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_07 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+test_contract (test_public.Task1.test_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.083s
+
+OK
+
+=== ticket_07 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+test_case_03 (test_public.Task2.test_case_03) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.108s
+
+OK
+
+=== ticket_08 test_main ===
+test_positions (test_main.TestMain.test_positions) ... ok
+test_single (test_main.TestMain.test_single) ... ok
+test_stable (test_main.TestMain.test_stable) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_08 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
+
+=== ticket_08 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.068s
+
+OK
+
+=== ticket_09 test_main ===
+test_fixed (test_main.TestMain.test_fixed) ... ok
+test_multiset (test_main.TestMain.test_multiset) ... ok
+test_undo (test_main.TestMain.test_undo) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_09 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+test_contract (test_public.Task1.test_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.092s
+
+OK
+
+=== ticket_09 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+test_contract (test_public.Task2.test_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.086s
+
+OK
+
+=== ticket_10 test_main ===
+test_changes (test_main.TestMain.test_changes) ... ok
+test_longest (test_main.TestMain.test_longest) ... ok
+test_single (test_main.TestMain.test_single) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_10 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.066s
+
+OK
+
+=== ticket_10 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
+
+=== ticket_11 test_main ===
+test_budget (test_main.TestMain.test_budget) ... ok
+test_shift (test_main.TestMain.test_shift) ... ok
+test_zero (test_main.TestMain.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_11 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.067s
+
+OK
+
+=== ticket_11 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.059s
+
+OK
+
+=== ticket_12 test_main ===
+test_check (test_main.TestMain.test_check) ... ok
+test_fresh_copy (test_main.TestMain.test_fresh_copy) ... ok
+test_original (test_main.TestMain.test_original) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_12 test_public.Task1 ===
+test_cli (test_public.Task1.test_cli) ... ok
+test_measure (test_public.Task1.test_measure) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.051s
+
+OK
+
+=== ticket_12 test_public.Task2 ===
+test_cli (test_public.Task2.test_cli) ... ok
+test_failure (test_public.Task2.test_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.049s
+
+OK
+
+=== ticket_13 test_main ===
+test_integral (test_main.TestMain.test_integral) ... ok
+test_multiple (test_main.TestMain.test_multiple) ... ok
+test_none (test_main.TestMain.test_none) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_13 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
+
+=== ticket_13 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.061s
+
+OK
+
+=== ticket_14 test_main ===
+test_below (test_main.TestMain.test_below) ... ok
+test_gap (test_main.TestMain.test_gap) ... ok
+test_rank (test_main.TestMain.test_rank) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_14 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
+
+=== ticket_14 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.061s
+
+OK
+
+=== ticket_15 test_main ===
+test_equal (test_main.TestMain.test_equal) ... ok
+test_found (test_main.TestMain.test_found) ... ok
+test_history (test_main.TestMain.test_history) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_15 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
+
+=== ticket_15 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
+
+=== ticket_16 test_main ===
+test_partial (test_main.TestMain.test_partial) ... ok
+test_step (test_main.TestMain.test_step) ... ok
+test_ties (test_main.TestMain.test_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_16 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
+
+=== ticket_16 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
+
+=== ticket_17 test_main ===
+test_by_value (test_main.TestMain.test_by_value) ... ok
+test_default (test_main.TestMain.test_default) ... ok
+test_ties (test_main.TestMain.test_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_17 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.061s
+
+OK
+
+=== ticket_17 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+test_case_03 (test_public.Task2.test_case_03) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.091s
+
+OK
+
+=== ticket_18 test_main ===
+test_copy (test_main.TestMain.test_copy) ... ok
+test_replace (test_main.TestMain.test_replace) ... ok
+test_zero (test_main.TestMain.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_18 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+test_contract (test_public.Task1.test_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.080s
+
+OK
+
+=== ticket_18 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
+
+=== ticket_19 test_main ===
+test_early (test_main.TestMain.test_early) ... ok
+test_one_miss (test_main.TestMain.test_one_miss) ... ok
+test_short (test_main.TestMain.test_short) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_19 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.062s
+
+OK
+
+=== ticket_19 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.063s
+
+OK
+
+=== ticket_20 test_main ===
+test_missing (test_main.TestMain.test_missing) ... ok
+test_remaining (test_main.TestMain.test_remaining) ... ok
+test_unmatched (test_main.TestMain.test_unmatched) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_20 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.059s
+
+OK
+
+=== ticket_20 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.061s
+
+OK
+
+=== ticket_21 test_main ===
+test_independent (test_main.TestMain.test_independent) ... ok
+test_indices (test_main.TestMain.test_indices) ... ok
+test_no_repeat (test_main.TestMain.test_no_repeat) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_21 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.062s
+
+OK
+
+=== ticket_21 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+test_case_03 (test_public.Task2.test_case_03) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.091s
+
+OK
+
+=== ticket_22 test_main ===
+test_below (test_main.TestMain.test_below) ... ok
+test_distance (test_main.TestMain.test_distance) ... ok
+test_tie (test_main.TestMain.test_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_22 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
+
+=== ticket_22 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
+
+=== ticket_23 test_main ===
+test_full (test_main.TestMain.test_full) ... ok
+test_rank (test_main.TestMain.test_rank) ... ok
+test_second_block (test_main.TestMain.test_second_block) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_23 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.062s
+
+OK
+
+=== ticket_23 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+test_case_03 (test_public.Task2.test_case_03) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.091s
+
+OK
+
+=== ticket_24 test_main ===
+test_change (test_main.TestMain.test_change) ... ok
+test_equal (test_main.TestMain.test_equal) ... ok
+test_ordered (test_main.TestMain.test_ordered) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+=== ticket_24 test_public.Task1 ===
+test_case_01 (test_public.Task1.test_case_01) ... ok
+test_case_02 (test_public.Task1.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.061s
+
+OK
+
+=== ticket_24 test_public.Task2 ===
+test_case_01 (test_public.Task2.test_case_01) ... ok
+test_case_02 (test_public.Task2.test_case_02) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.060s
+
+OK
